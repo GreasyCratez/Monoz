@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "monoz",
+  "kind": "instrument",
+  "style": "mono-bass",
+  "family": "Synth",
+  "tags": [
+    "monophonic",
+    "bass",
+    "lead",
+    "analog",
+    "filter",
+    "sequencer",
+    "arpeggiator",
+    "saturation"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "mono"
+  ],
+  "vst3": "Instrument|Synth"
+}
